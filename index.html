@@ -3,114 +3,149 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:,">
 <title>Royal Tadka — Fully AC Family Restaurant, Veg &amp; Non-Veg, Multi-Cuisine, Main Road, Ramgarh Cantt</title>
 <meta name="description" content="Royal Tadka, Ramgarh — fully AC family restaurant, both veg and non-veg, multi-cuisine. Chicken biryani, mushroom double dhakkan, handi paneer, chicken tikka butter masala, chicken leg kabab. 1st Floor, Milap Building, Main Road, Ramgarh Cantt. Daily 10:30 AM – 10:30 PM. FREE home delivery. Price on Enquiry.">
 <style>
 :root{
-  --cream:#faf3e7; --cream2:#fff8ee; --card:#fffdf8;
-  --ink:#2b1a12; --muted:#7a5c48; --line:#e8d9c3;
-  --red:#8c2f1b; --red-dark:#6e2313; --gold:#c89b3c; --gold-soft:#f3e3bd;
-  --green:#1d6b1d; --wa:#25d366; --radius:14px;
+  --navy:#0a1128; --navy2:#0d1b3e; --surface:#131f45; --surface2:#18264f;
+  --ink:#f4ead8; --muted:#a8b0c8; --line:rgba(212,160,23,.28);
+  --gold:#d4a017; --gold-soft:#f3e3bd; --gold-bright:#f0c040;
+  --red:#c2410c; --green:#22c55e; --wa:#25d366; --radius:14px;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--navy);color:var(--ink);line-height:1.55}
 h1,h2,h3,.brand,.serif{font-family:Georgia,'Times New Roman',serif}
 a{text-decoration:none;color:inherit}
 img{display:block;max-width:100%}
 .wrap{max-width:1080px;margin:0 auto;padding:0 18px 120px}
 
 /* ---------- Topbar ---------- */
-.topbar{position:sticky;top:0;z-index:50;background:#2b1a12;color:#f7ead6;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;box-shadow:0 2px 14px rgba(0,0,0,.35);gap:10px}
+.topbar{position:sticky;top:0;z-index:50;background:#060a18;color:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:12px 18px;box-shadow:0 2px 14px rgba(0,0,0,.5);gap:10px;border-bottom:1px solid rgba(212,160,23,.25)}
 .brand{font-size:24px;font-weight:800;letter-spacing:.4px;color:#fff}
 .brand em{font-style:normal;color:var(--gold)}
 .brand small{display:block;font-family:'Segoe UI',system-ui,sans-serif;font-size:11px;font-weight:500;opacity:.75;letter-spacing:.4px}
 .topbtns{display:flex;gap:8px;align-items:center}
 .wabtn{background:var(--wa);color:#fff;padding:9px 15px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
-.cartbtn{position:relative;background:var(--cream2);color:var(--ink);border:1px solid var(--line);padding:9px 15px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
+.cartbtn{position:relative;background:var(--gold);color:#1a1206;border:1px solid var(--gold);padding:9px 15px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
 .cartcount{position:absolute;top:-8px;right:-8px;background:var(--red);color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px}
 
 /* ---------- Hero ---------- */
-.hero{position:relative;color:#fff;overflow:hidden;background:#2b1a12}
-.hero img.heroimg{width:100%;height:420px;object-fit:cover;object-position:center 35%}
-.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,18,.15) 0%,rgba(43,26,18,.45) 45%,rgba(43,26,18,.92) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:26px 20px}
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--navy2)}
+.hero img.heroimg{width:100%;height:520px;object-fit:cover;object-position:center 35%}
+.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,17,40,.25) 0%,rgba(10,17,40,.55) 45%,rgba(10,17,40,.96) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:30px 20px}
 .hero .inner{max-width:1080px;margin:0 auto;width:100%}
-.eyebrow{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
-.hero h1{font-size:42px;line-height:1.08;margin:8px 0 6px;text-shadow:0 2px 12px rgba(0,0,0,.4)}
-.hero p.sub{font-size:16px;opacity:.96;max-width:620px}
-.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
-.pill{background:rgba(255,248,238,.14);border:1px solid rgba(255,248,238,.45);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;backdrop-filter:blur(2px)}
-.herobtns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-bright)}
+.hero h1{font-size:clamp(44px,8vw,64px);line-height:1.05;margin:10px 0 8px;text-shadow:0 2px 16px rgba(0,0,0,.5)}
+.hero p.sub{font-size:17px;opacity:.96;max-width:640px;color:#e8e2d2}
+.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+.pill{background:rgba(212,160,23,.16);border:1px solid rgba(212,160,23,.55);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;color:var(--gold-soft)}
+.herobtns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
 .btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:800;font-size:15px;text-align:center}
 .btn-wa{background:var(--wa);color:#fff}
-.btn-light{background:var(--cream2);color:var(--ink)}
-.btn-red{background:var(--red);color:#fff}
-.btn.ghost{background:transparent;color:var(--red);border:2px solid var(--red)}
+.btn-light{background:#f4ead8;color:#0a1128}
+.btn-red{background:var(--gold);color:#1a1206}
+.btn.ghost{background:transparent;color:var(--gold-bright);border:2px solid var(--gold)}
 .hero .realnote{margin-top:14px;font-size:12.5px;opacity:.85}
 
 /* ---------- Trust strip ---------- */
-.trustbar{background:var(--red-dark);color:#f7ead6}
-.trustbar .inner{max-width:1080px;margin:0 auto;padding:18px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.trustbar{background:#060a18;color:var(--ink);border-bottom:1px solid rgba(212,160,23,.25)}
+.trustbar .inner{max-width:1080px;margin:0 auto;padding:20px 18px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 @media(min-width:760px){.trustbar .inner{grid-template-columns:repeat(4,1fr)}}
 .trustbar .t{text-align:center}
 .trustbar .t b{display:block;font-size:17px;color:#fff}
-.trustbar .t span{font-size:12.5px;opacity:.85}
+.trustbar .t span{font-size:12.5px;color:var(--muted)}
 
 /* ---------- Sections ---------- */
-.sec{margin-top:38px}
-.sec h2{font-size:28px;margin-bottom:4px;color:var(--red-dark)}
+.sec{margin-top:42px}
+.sec h2{font-size:32px;margin-bottom:4px;color:#fff}
 .sec h2 .rule{color:var(--gold)}
 .sec p.lead{color:var(--muted);font-size:15px;margin-bottom:16px}
-.notice{background:#fff7ed;border-left:5px solid var(--gold);color:#7c2d12;padding:12px 16px;margin:16px auto 0;max-width:1080px;border-radius:8px;font-size:14px}
+.notice{background:#131f45;border-left:5px solid var(--gold);color:#e8e2d2;padding:12px 16px;margin:16px auto 0;max-width:1080px;border-radius:8px;font-size:14px}
 
 /* ---------- Cuisine tiles ---------- */
-.cuisines{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.cuisines{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:18px}
 @media(min-width:760px){.cuisines{grid-template-columns:repeat(4,1fr)}}
-.cuisine{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 14px;text-align:center;cursor:pointer;transition:transform .15s, box-shadow .15s}
-.cuisine:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(140,47,27,.15)}
+.cuisine{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 14px;text-align:center;cursor:pointer;transition:transform .15s, box-shadow .15s}
+.cuisine:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.4)}
 .cuisine .ico{font-size:30px;line-height:1}
-.cuisine b{display:block;font-family:Georgia,serif;font-size:16px;margin:8px 0 2px;color:var(--red-dark)}
+.cuisine b{display:block;font-family:Georgia,serif;font-size:16px;margin:8px 0 2px;color:#fff}
 .cuisine span{font-size:12.5px;color:var(--muted)}
-.cuisine.on{border-color:var(--red);box-shadow:0 0 0 2px var(--red) inset}
+.cuisine.on{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold) inset}
 
 /* ---------- Menu ---------- */
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.chip{border:1.5px solid var(--line);background:var(--card);padding:8px 15px;border-radius:999px;font-size:14px;font-weight:700;cursor:pointer;color:var(--ink)}
-.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.chip{border:1.5px solid var(--line);background:var(--surface);padding:8px 15px;border-radius:999px;font-size:14px;font-weight:700;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--gold);border-color:var(--gold);color:#1a1206}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(43,26,18,.05)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 12px rgba(0,0,0,.35)}
 .card .imgwrap{position:relative}
 .card img{width:100%;height:170px;object-fit:cover}
-.sampletag{position:absolute;top:8px;left:8px;background:rgba(43,26,18,.75);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
-.sampletag.realtag{background:rgba(29,107,29,.9)}
+.sampletag{position:absolute;top:8px;left:8px;background:rgba(6,10,24,.75);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
+.sampletag.realtag{background:rgba(34,197,94,.9)}
 .card .body{padding:13px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:16px;line-height:1.3;color:var(--red-dark)}
+.card h3{font-size:16px;line-height:1.3;color:#fff}
 .card .spec{font-size:12.5px;color:var(--muted);margin:4px 0 8px}
-.price{font-size:17px;font-weight:800;color:var(--red-dark)}
-.price small{display:block;font-size:11px;color:#b45309;font-weight:600}
-.addbtn{margin-top:auto;background:var(--red);color:#fff;border:0;padding:11px;border-radius:10px;font-weight:800;font-size:14px;cursor:pointer;width:100%}
-.addbtn:hover{background:var(--red-dark)}
-.addbtn.incart{background:#16a34a}
+.price{font-size:17px;font-weight:800;color:var(--gold-bright)}
+.price small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.addbtn{margin-top:auto;background:var(--gold);color:#1a1206;border:0;padding:11px;border-radius:10px;font-weight:800;font-size:14px;cursor:pointer;width:100%}
+.addbtn:hover{filter:brightness(1.1)}
+.addbtn.incart{background:#16a34a;color:#fff}
 .qtyrow{display:none;margin-top:8px;align-items:center;justify-content:space-between}
 .qtyrow.show{display:flex}
-.qtyrow button{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-size:18px;font-weight:800;cursor:pointer}
+.qtyrow button{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface2);color:#fff;font-size:18px;font-weight:800;cursor:pointer}
 .qtyrow span{font-weight:800;font-size:15px}
 .note{font-size:13px;color:var(--muted);text-align:center;margin-top:18px}
+
+/* ---------- Tadka Special centrepiece ---------- */
+.tadka-banner{position:relative;overflow:hidden;border-radius:22px;border:1px solid rgba(212,160,23,.5);
+  background:
+    radial-gradient(420px 220px at 18% 0%, rgba(255,120,40,.55), transparent 65%),
+    radial-gradient(520px 300px at 85% 20%, rgba(194,65,12,.6), transparent 65%),
+    radial-gradient(600px 340px at 50% 115%, rgba(212,160,23,.5), transparent 70%),
+    linear-gradient(135deg,#1a0b02 0%,#2b1206 45%,#0d1b3e 100%);
+  padding:34px 26px 30px;text-align:center;box-shadow:0 14px 44px rgba(0,0,0,.5)}
+.tadka-banner::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(220px 90px at 50% 108%, rgba(255,180,60,.75), transparent 70%);
+  animation:tadka-flicker 2.6s ease-in-out infinite alternate}
+@keyframes tadka-flicker{from{opacity:.55}to{opacity:1}}
+.tadka-flame{font-size:52px;line-height:1;filter:drop-shadow(0 0 18px rgba(255,140,40,.9))}
+.tadka-eyebrow{font-size:13px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-bright);margin-top:10px}
+.tadka-banner h3{font-size:clamp(34px,6vw,52px);line-height:1.05;color:#fff;margin:10px 0 8px;text-shadow:0 3px 18px rgba(0,0,0,.55)}
+.tadka-banner h3 em{font-style:normal;color:var(--gold-bright)}
+.tadka-banner p{font-size:16px;color:#f3e3bd;max-width:620px;margin:0 auto}
+.tadka-dishes{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0 4px}
+.tadka-dishes span{background:rgba(255,248,238,.12);border:1px solid rgba(255,200,90,.55);color:#ffe9b0;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:700}
+.tadka-banner .tadka-cta{display:inline-block;margin-top:20px;background:var(--wa);color:#fff;padding:13px 26px;border-radius:999px;font-weight:800;font-size:15px}
+.tadka-note{font-size:12.5px;color:var(--muted);margin-top:12px}
+
+/* ---------- Top Picks (services grid) ---------- */
+.picks{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:640px){.picks{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.picks{grid-template-columns:repeat(3,1fr)}}
+.pick{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px;box-shadow:0 2px 12px rgba(0,0,0,.35);border-top:3px solid var(--gold)}
+.pick:first-child{border-top-color:#ff7a1a}
+.pick .pick-ico{font-size:26px}
+.pick h3{font-size:19px;color:#fff;margin:8px 0 4px}
+.pick .price{font-size:17px;font-weight:800;color:var(--gold-bright);margin:2px 0 12px}
+.pick .pick-order{display:inline-block;background:transparent;color:var(--gold-bright);border:1.5px solid var(--gold);padding:8px 16px;border-radius:999px;font-weight:700;font-size:13.5px}
+.pick .pick-order:hover{background:var(--gold);color:#1a1206}
 
 /* ---------- Services / why ---------- */
 .services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 @media(min-width:760px){.services{grid-template-columns:repeat(4,1fr)}}
-.services .t{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px}
+.services .t{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px}
 .services .t .ico{font-size:26px}
-.services .t b{display:block;font-size:15px;margin:8px 0 3px;color:var(--red-dark)}
+.services .t b{display:block;font-size:15px;margin:8px 0 3px;color:#fff}
 .services .t span{font-size:13px;color:var(--muted)}
 .ratings{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
 @media(min-width:760px){.ratings{grid-template-columns:repeat(3,1fr)}}
-.ratings .r{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center}
+.ratings .r{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center}
 .ratings .r .stars{font-size:22px;color:var(--gold);letter-spacing:2px}
-.ratings .r b{display:block;font-size:16px;margin-top:6px}
+.ratings .r b{display:block;font-size:16px;margin-top:6px;color:#fff}
 .ratings .r span{font-size:13px;color:var(--muted)}
 
 /* ---------- Gallery ---------- */
@@ -118,64 +153,65 @@ img{display:block;max-width:100%}
 .gal figure{margin:0}
 .gal img{width:100%;height:240px;object-fit:cover;border-radius:var(--radius);display:block}
 .gal figcaption{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;padding:9px 4px 0}
-.gal .realtag2{display:inline-block;background:#e2f3e2;color:var(--green);font-size:11px;font-weight:800;padding:2px 8px;border-radius:6px;margin-top:4px}
+.gal .realtag2{display:inline-block;background:#14532d;color:#86efac;font-size:11px;font-weight:800;padding:2px 8px;border-radius:6px;margin-top:4px}
 
 /* ---------- Visit / hours ---------- */
 .open-pill{display:inline-block;padding:8px 18px;border-radius:999px;font-weight:800;font-size:15px;margin-bottom:14px}
-.open-pill.open{background:#e2f3e2;color:var(--green)}
-.open-pill.closed{background:#fbe7e7;color:#9b1c1c}
-.hours{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden}
-.hours td{padding:11px 14px;border-bottom:1px solid var(--line);font-size:15px}
+.open-pill.open{background:#14532d;color:#86efac}
+.open-pill.closed{background:#7f1d1d;color:#fca5a5}
+.hours{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden}
+.hours td{padding:11px 14px;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px;color:var(--ink)}
 .hours tr:last-child td{border-bottom:0}
-.hours tr.today td{font-weight:800;background:var(--gold-soft)}
-.contact-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-top:16px}
+.hours tr.today td{font-weight:800;background:rgba(212,160,23,.18);color:#fff}
+.contact-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-top:16px}
 .contact-box p{margin:7px 0;font-size:15px}
 .call-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 
 /* ---------- Enquiry ---------- */
-form.enq{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
-form.enq label{display:block;font-weight:700;font-size:14px;margin:12px 0 4px}
-form.enq input,form.enq select,form.enq textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit;background:#fff}
-form.enq button{margin-top:16px;background:var(--red);color:#fff;border:0;padding:14px 22px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer;width:100%}
-form.enq button:hover{background:var(--red-dark)}
+form.enq{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+form.enq label{display:block;font-weight:700;font-size:14px;margin:12px 0 4px;color:#fff}
+form.enq input,form.enq select,form.enq textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit;background:#fff;color:#111}
+form.enq button{margin-top:16px;background:var(--gold);color:#1a1206;border:0;padding:14px 22px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer;width:100%}
+form.enq button:hover{filter:brightness(1.1)}
 
 /* ---------- Footer / cart / fab ---------- */
-footer{background:#2b1a12;color:#d8c3ae;text-align:center;padding:26px 16px 130px;font-size:13.5px;line-height:1.8}
+footer{background:#060a18;color:#9aa3b8;text-align:center;padding:26px 16px 130px;font-size:13.5px;line-height:1.8;border-top:1px solid rgba(212,160,23,.25)}
 footer b{color:#fff}
 footer a{color:var(--gold)}
-.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fffdf8;border-top:2px solid var(--red);box-shadow:0 -4px 18px rgba(0,0,0,.18);padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:10px}
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#131f45;border-top:2px solid var(--gold);box-shadow:0 -4px 18px rgba(0,0,0,.5);padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:10px;color:#fff}
 .cartbar.show{display:flex}
 .cartbar .tot{font-weight:800;font-size:17px}
 .cartbar .tot small{display:block;font-size:12px;color:var(--muted);font-weight:600}
-.viewcart{background:var(--red);color:#fff;border:0;padding:12px 20px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}
+.viewcart{background:var(--gold);color:#1a1206;border:0;padding:12px 20px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}
 .drawer{position:fixed;inset:0;z-index:70;display:none}
 .drawer.show{display:block}
-.drawer .scrim{position:absolute;inset:0;background:rgba(43,26,18,.6)}
-.drawer .panel{position:absolute;left:0;right:0;bottom:0;background:#fffdf8;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:20px 16px 26px}
-.drawer h2{font-size:20px;margin-bottom:4px}
-.citem{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.drawer .scrim{position:absolute;inset:0;background:rgba(6,10,24,.7)}
+.drawer .panel{position:absolute;left:0;right:0;bottom:0;background:#131f45;color:#fff;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:20px 16px 26px}
+.drawer h2{font-size:20px;margin-bottom:4px;color:#fff}
+.citem{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12);align-items:center}
 .citem img{width:64px;height:64px;object-fit:cover;border-radius:8px}
 .citem .ci{flex:1}
 .citem .ci b{font-size:14.5px}
 .citem .ci span{display:block;font-size:13px;color:var(--muted)}
 .citem .cq{display:flex;align-items:center;gap:8px}
-.citem .cq button{width:30px;height:30px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-weight:800;cursor:pointer}
-.citem .rm{background:none;border:0;color:#dc2626;font-size:13px;font-weight:700;cursor:pointer}
+.citem .cq button{width:30px;height:30px;border-radius:8px;border:1.5px solid var(--line);background:var(--surface2);color:#fff;font-weight:800;cursor:pointer}
+.citem .rm{background:none;border:0;color:#f87171;font-size:13px;font-weight:700;cursor:pointer}
 .dtotal{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding:14px 0}
 .dnote{font-size:13px;color:var(--muted);margin-bottom:10px}
 .orderbtn{background:var(--wa);color:#fff;border:0;width:100%;padding:15px;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer}
-.closebtn{background:#f1e8d8;border:0;width:100%;padding:11px;border-radius:10px;font-weight:700;margin-top:8px;cursor:pointer}
-.fab{position:fixed;right:16px;bottom:84px;z-index:65;background:var(--wa);color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.3)}
-.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);background:#2b1a12;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;z-index:80;opacity:0;transition:.3s;pointer-events:none;max-width:92vw;text-align:center}
+.closebtn{background:#1e2c55;color:#fff;border:0;width:100%;padding:11px;border-radius:10px;font-weight:700;margin-top:8px;cursor:pointer}
+.fab{position:fixed;right:16px;bottom:150px;z-index:65;background:var(--wa);color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);background:#f4ead8;color:#0a1128;padding:12px 20px;border-radius:999px;font-size:14px;z-index:80;opacity:0;transition:.3s;pointer-events:none;max-width:92vw;text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @media(max-width:480px){
   .hero img.heroimg{height:560px}
-  .hero h1{font-size:32px}
+  .hero h1{font-size:34px}
   .eyebrow{font-size:11px;letter-spacing:.14em}
   .brand{font-size:20px}
   .brand small{display:none}
   .hero .overlay{padding:20px 16px}
 }
+
 </style>
 </head>
 <body>
@@ -192,7 +228,7 @@ footer a{color:var(--gold)}
   <div class="overlay"><div class="inner">
     <div class="eyebrow">Fully AC Family Restaurant &middot; Ramgarh Cantt</div>
     <h1>Swad ka royal<br>andaaz.</h1>
-    <p class="sub">Royal Tadka — 1st Floor, Milap Building, near Subhash Chowk, Main Road, Ramgarh Cantt. Fully AC Family Restaurant — Both Veg And Non-Veg, Multi-Cuisine, FREE HOME DELIVERY.</p>
+    <p class="sub" data-admin="tagline">Royal Tadka — 1st Floor, Milap Building, near Subhash Chowk, Main Road, Ramgarh Cantt. Fully AC Family Restaurant — Both Veg And Non-Veg, Multi-Cuisine, FREE HOME DELIVERY.</p>
     <div class="pillrow"><span class="pill">Fully AC Family Restaurant</span><span class="pill">Veg &amp; Non-Veg &bull; Multi-Cuisine</span><span class="pill">Daily 10:30 AM &ndash; 10:30 PM</span></div>
     <div class="herobtns">
       <a class="btn btn-wa" href="https://wa.me/918092828701?text=Namaste%2C%20mujhe%20Royal%20Tadka%20se%20order%20karna%20hai.">WhatsApp par Order Karein</a>
@@ -215,15 +251,25 @@ footer a{color:var(--gold)}
   <section class="sec" id="shop">
     <h2><span class="rule">&#10022;</span> Menu &mdash; Order Karein</h2>
     <p class="lead">Pasand aaya khana cart mein daalein — <b>FREE Home Delivery</b> ke liye ya <b>Table T1&ndash;T12</b> chun kar restaurant mein order karein, phir <b>Order on WhatsApp</b> dabayein. Har dish ka rate <b>Price on Enquiry</b> hai.</p>
+    <div class="cuisines" id="cuisines"></div>
     <div class="chips" id="chips"></div>
     <div class="grid" id="grid"></div>
     <p class="note">* Dish photos sample hain — asli menu aur rate WhatsApp par confirm karein.</p>
   </section>
 
-  <section class="sec" id="services">
-    <h2><span class="rule">&#10022;</span> Hamari Cuisines</h2>
-    <p class="lead">Ek hi chhat ke neeche — Biryani, North Indian, Veg aur Non-Veg. Kisi bhi cuisine par tap karke uska menu dekhein.</p>
-    <div class="cuisines" id="cuisines"></div>
+<section class="sec" id="services">
+    <div class="tadka-banner" id="tadka-special">
+      <div class="tadka-flame">&#128293;</div>
+      <div class="tadka-eyebrow">Tadka Special</div>
+      <h3>Sizzling Tadka, <em>Royal Swad</em></h3>
+      <p>Tandoor ki aanch aur tadke ki khushboo — Royal Tadka ki pehchaan. Chicken Tikka Butter Masala aur Chicken Leg Kabab, tandoor se seedha aapki plate tak.</p>
+      <div class="tadka-dishes"><span>&#128293; Chicken Tikka Butter Masala</span><span>&#127828; Chicken Leg Kabab</span><span>&#127836; Chicken Biryani</span></div>
+      <a class="tadka-cta" href="https://wa.me/918092828701?text=Namaste%2C%20mujhe%20Royal%20Tadka%20se%20order%20karna%20hai.">Tadka Special Order Karein &rarr;</a>
+      <p class="tadka-note">FREE Home Delivery &bull; Table Order T1&ndash;T12 &bull; Daily 10:30 AM &ndash; 10:30 PM</p>
+    </div>
+    <h2 style="margin-top:30px"><span class="rule">&#10022;</span> Top Picks</h2>
+    <p class="lead">Restaurant ke sabse pasandeeda dishes — Price on Enquiry. Cart mein daalein ya WhatsApp par order karein.</p>
+    <div class="picks" id="services-grid"><div class="pick"><div class="pick-ico">🔥</div><h3>Chicken Biryani</h3><div class="price">Price on Enquiry</div><a class="pick-order" href="https://wa.me/918092828701?text=Namaste%2C%20mujhe%20Royal%20Tadka%20se%20order%20karna%20hai.">Order on WhatsApp &rarr;</a></div><div class="pick"><div class="pick-ico">🔥</div><h3>Mushroom Double Dhakkan</h3><div class="price">Price on Enquiry</div><a class="pick-order" href="https://wa.me/918092828701?text=Namaste%2C%20mujhe%20Royal%20Tadka%20se%20order%20karna%20hai.">Order on WhatsApp &rarr;</a></div><div class="pick"><div class="pick-ico">🔥</div><h3>Handi Paneer</h3><div class="price">Price on Enquiry</div><a class="pick-order" href="https://wa.me/918092828701?text=Namaste%2C%20mujhe%20Royal%20Tadka%20se%20order%20karna%20hai.">Order on WhatsApp &rarr;</a></div><div class="pick"><div class="pick-ico">🔥</div><h3>Chicken Tikka Butter Masala</h3><div class="price">Price on Enquiry</div><a class="pick-order" href="https://wa.me/918092828701?text=Namaste%2C%20mujhe%20Royal%20Tadka%20se%20order%20karna%20hai.">Order on WhatsApp &rarr;</a></div><div class="pick"><div class="pick-ico">🔥</div><h3>Chicken Leg Kabab</h3><div class="price">Price on Enquiry</div><a class="pick-order" href="https://wa.me/918092828701?text=Namaste%2C%20mujhe%20Royal%20Tadka%20se%20order%20karna%20hai.">Order on WhatsApp &rarr;</a></div></div>
   </section>
 
   <section class="sec">
@@ -271,9 +317,9 @@ footer a{color:var(--gold)}
     <span class="open-pill" id="open-pill">Checking hours&hellip;</span>
     <table class="hours" id="hours-table"></table>
     <div class="contact-box">
-      <p><b>Address:</b> 1st Floor, Milap Building, near Subhash Chowk, Main Road, Ramgarh Cantt, Jharkhand 829122</p>
-      <p><b>Phone:</b> <a href="tel:+918092828701">+91 80928 28701</a></p>
-      <p><b>Hours:</b> Daily 10:30 AM – 10:30 PM</p>
+      <p><b>Address:</b> <span data-admin="address">1st Floor, Milap Building, near Subhash Chowk, Main Road, Ramgarh Cantt, Jharkhand 829122</span></p>
+      <p><b>Phone:</b> <a href="tel:+918092828701" data-admin="phone">+91 80928 28701</a></p>
+      <p><b>Hours:</b> <span data-admin="hours">Daily 10:30 AM – 10:30 PM</span></p>
       <div class="call-row">
         <a class="btn btn-red" href="tel:+918092828701">Call Now</a>
         <a class="btn ghost" href="https://wa.me/918092828701?text=Namaste%2C%20mujhe%20Royal%20Tadka%20se%20order%20karna%20hai.">WhatsApp Us</a>
@@ -314,7 +360,7 @@ footer a{color:var(--gold)}
 </div>
 
 <div class="drawer" id="drawer">
-  <div class="scrim" onclick="closeDrawer()"></div>
+  <div class="scrim" onclick="closeCartDrawer()"></div>
   <div class="panel">
     <h2>&#128722; Aapka Cart</h2>
     <p class="dnote">Order WhatsApp par jayega — dukaan se rate confirm hoga.</p>
@@ -324,7 +370,7 @@ footer a{color:var(--gold)}
     <label style="font-weight:700;font-size:14px">Aapka Naam</label>
     <input id="custName" type="text" placeholder="Apna naam likhein" style="width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;margin:6px 0 12px">
     <button class="orderbtn" onclick="orderWhatsApp()">Order on WhatsApp</button>
-    <button class="closebtn" onclick="closeDrawer()">Aur Products Dekhein</button>
+    <button class="closebtn" onclick="closeCartDrawer()">Aur Products Dekhein</button>
   </div>
 </div>
 <div class="toast" id="toast"></div>
@@ -391,7 +437,7 @@ function renderDrawer(){
   document.getElementById('cartTotal').textContent=cartCount();
 }
 function openDrawer(){renderDrawer();document.getElementById('drawer').classList.add('show');}
-function closeDrawer(){document.getElementById('drawer').classList.remove('show');}
+function closeCartDrawer(){document.getElementById('drawer').classList.remove('show');}
 function orderText(){
   var n=cartCount();
   var name=document.getElementById('custName').value.trim()||'Customer';
@@ -428,5 +474,283 @@ function showToast(msg){
 }
 renderChips();renderGrid();renderCuisines();
 </script>
+<!-- ===== PREMIUM SNIPPET: Admin panel + AI Assistant (shared, v1) ===== -->
+<!-- Inject this fragment right before </body>. Replace __CONFIG_JSON__ with the
+     per-site JSON config. Do NOT rename any id below — the video recorder and
+     verification scripts click #ww-admin-btn / #ww-ai-btn. No password anywhere:
+     the Admin panel opens directly on click. -->
+<style>
+:root{--ww-accent:#16a34a}
+#ww-admin-btn{position:fixed;left:14px;bottom:14px;z-index:9000;background:#111827;color:#fff;border:1px solid #374151;padding:10px 16px;border-radius:999px;font:700 13px Arial,Helvetica,sans-serif;letter-spacing:.08em;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+#ww-admin-btn:hover{background:#1f2937}
+#ww-admin-panel{position:fixed;top:0;right:0;bottom:0;width:min(380px,94vw);background:#fff;color:#111827;z-index:9001;box-shadow:-6px 0 30px rgba(0,0,0,.3);transform:translateX(105%);transition:transform .28s ease;display:flex;flex-direction:column;font-family:Arial,Helvetica,sans-serif}
+#ww-admin-panel.open{transform:translateX(0)}
+#ww-admin-panel header{background:#111827;color:#fff;padding:16px}
+#ww-admin-panel header b{font-size:17px}
+#ww-admin-panel header small{display:block;color:#9ca3af;font-size:12px;margin-top:3px}
+#ww-admin-tabs{display:flex;border-bottom:1px solid #e5e7eb}
+#ww-admin-tabs button{flex:1;padding:12px 4px;border:none;background:#f9fafb;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;color:#6b7280;border-bottom:3px solid transparent}
+#ww-admin-tabs button.active{color:#111827;border-bottom-color:var(--ww-accent);background:#fff}
+#ww-admin-body{flex:1;overflow-y:auto;padding:14px}
+#ww-admin-body h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#6b7280;margin:14px 0 8px}
+#ww-admin-body h4:first-child{margin-top:0}
+.ww-enq{border:1px solid #e5e7eb;border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:14px;line-height:1.5}
+.ww-enq b{font-size:14px}
+.ww-enq small{color:#6b7280}
+.ww-enq button{float:right;border:1px solid #e5e7eb;background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer;font-size:12px}
+.ww-field{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:8px;font:14px Arial,Helvetica,sans-serif;margin:4px 0 10px;box-sizing:border-box}
+.ww-field:focus{outline:2px solid var(--ww-accent);outline-offset:1px}
+#ww-admin-body label{font-size:13px;font-weight:700;color:#374151}
+.ww-save{width:100%;padding:12px;border:none;border-radius:10px;background:var(--ww-accent);color:#fff;font:700 15px Arial,Helvetica,sans-serif;cursor:pointer;margin-top:6px}
+.ww-stat-row{display:flex;gap:10px}
+.ww-stat{flex:1;background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:12px;text-align:center}
+.ww-stat b{display:block;font-size:24px}
+.ww-stat span{font-size:12px;color:#6b7280}
+.ww-toggle{display:flex;align-items:center;justify-content:space-between;border:1px solid #e5e7eb;border-radius:10px;padding:12px;font-size:14px;font-weight:700}
+.ww-toggle input{width:20px;height:20px;accent-color:var(--ww-accent)}
+.ww-close-x{position:absolute;top:10px;right:12px;background:none;border:none;color:#9ca3af;font-size:22px;cursor:pointer}
+#ww-ai-btn{position:fixed;right:14px;bottom:86px;z-index:9000;background:var(--ww-accent);color:#fff;border:none;padding:12px 18px;border-radius:999px;font:700 14px Arial,Helvetica,sans-serif;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+#ww-ai-btn:hover{filter:brightness(1.08)}
+#ww-ai-panel{position:fixed;right:14px;bottom:140px;width:min(360px,94vw);max-height:min(480px,70vh);background:#fff;color:#111827;z-index:9001;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.35);display:none;flex-direction:column;overflow:hidden;font-family:Arial,Helvetica,sans-serif}
+#ww-ai-panel.open{display:flex}
+#ww-ai-panel header{background:var(--ww-accent);color:#fff;padding:13px 15px}
+#ww-ai-panel header b{font-size:15px}
+#ww-ai-panel header small{display:block;opacity:.9;font-size:12px;margin-top:2px}
+#ww-ai-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:120px}
+.ww-msg{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14px;line-height:1.5;white-space:pre-line}
+.ww-msg.bot{background:#f3f4f6;align-self:flex-start;border-bottom-left-radius:4px}
+.ww-msg.user{background:var(--ww-accent);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.ww-msg.bot a{color:var(--ww-accent);font-weight:700}
+#ww-ai-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
+#ww-ai-chips button{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:6px 11px;font-size:12.5px;cursor:pointer}
+#ww-ai-chips button:hover{border-color:var(--ww-accent);color:var(--ww-accent)}
+#ww-ai-form{display:flex;border-top:1px solid #e5e7eb}
+#ww-ai-input{flex:1;border:none;padding:13px;font:14px Arial,Helvetica,sans-serif;outline:none}
+#ww-ai-form button{border:none;background:var(--ww-accent);color:#fff;padding:0 18px;font:700 14px Arial,Helvetica,sans-serif;cursor:pointer}
+</style>
+<button id="ww-admin-btn" type="button" onclick="window.__wwAdmin&&window.__wwAdmin.open()">&#9881; Admin</button>
+<div id="ww-admin-panel" role="dialog" aria-label="Admin panel">
+  <header><button class="ww-close-x" type="button" onclick="window.__wwAdmin&&window.__wwAdmin.close()">&times;</button>
+    <b id="ww-admin-title">Admin Panel</b>
+    <small>No password — owner access. Enquiries yahin save hoti hain.</small></header>
+  <div id="ww-admin-tabs">
+    <button type="button" data-tab="enq" class="active" onclick="window.__wwAdmin&&window.__wwAdmin.tab('enq')">Enquiries</button>
+    <button type="button" data-tab="edit" onclick="window.__wwAdmin&&window.__wwAdmin.tab('edit')">Edit Info</button>
+    <button type="button" data-tab="stats" onclick="window.__wwAdmin&&window.__wwAdmin.tab('stats')">Stats</button>
+  </div>
+  <div id="ww-admin-body">
+    <div id="ww-tab-enq"></div>
+    <div id="ww-tab-edit" style="display:none"></div>
+    <div id="ww-tab-stats" style="display:none"></div>
+  </div>
+</div>
+<button id="ww-ai-btn" type="button" onclick="window.__wwAI&&window.__wwAI.toggle()">&#10022; AI Assistant</button>
+<div id="ww-ai-panel" role="dialog" aria-label="AI Assistant">
+  <header><b id="ww-ai-title">AI Assistant</b><small id="ww-ai-sub">Sirf is business ke baare mein poochhiye</small></header>
+  <div id="ww-ai-msgs"></div>
+  <div id="ww-ai-chips"></div>
+  <form id="ww-ai-form"><input id="ww-ai-input" type="text" placeholder="Apna sawaal likhiye..." autocomplete="off"><button type="submit">Send</button></form>
+</div>
+<script>
+window.PREMIUM = {"slug": "royal-tadka-restaurant-ramgarh", "name": "Royal Tadka", "phone": "918092828701", "city": "Ramgarh", "address": "1st Floor, Milap Building, near Subhash Chowk, Main Road, Ramgarh Cantt, Jharkhand 829122", "hoursText": "Daily 10:30 AM – 10:30 PM", "tagline": "Royal Tadka — 1st Floor, Milap Building, near Subhash Chowk, Main Road, Ramgarh Cantt. Fully AC Family Restaurant — Both Veg And Non-Veg, Multi-Cuisine, FREE HOME DELIVERY.", "services": [{"name": "Chicken Biryani", "price": "Price on Enquiry"}, {"name": "Mushroom Double Dhakkan", "price": "Price on Enquiry"}, {"name": "Handi Paneer", "price": "Price on Enquiry"}, {"name": "Chicken Tikka Butter Masala", "price": "Price on Enquiry"}, {"name": "Chicken Leg Kabab", "price": "Price on Enquiry"}], "chips": ["Timings kya hai?", "Biryani ka rate kya hai?", "Home delivery hai?", "Address kya hai?"], "faqs": [{"keys": ["delivery", "home delivery"], "a": "FREE HOME DELIVERY hai — WhatsApp par order karein."}, {"keys": ["table"], "a": "Table Order T1–T12 available hai — restaurant mein baith kar order karein."}, {"keys": ["tadka", "tandoor", "tandoori"], "a": "Tadka Special: Chicken Tikka Butter Masala aur Chicken Leg Kabab — tandoor se seedha aapki plate tak."}, {"keys": ["veg", "non-veg", "nonveg"], "a": "Dono Veg aur Non-Veg available hai — Fully AC Family Restaurant, Multi-Cuisine."}, {"keys": ["rating", "review"], "a": "Ratings: Places 4.8★ (88 reviews), Google 3.8★ (1,921 reviews)."}], "accent": "#c2410c", "serviceCardHtml": "<div class=\"pick\"><div class=\"pick-ico\">🔥</div><h3>{name}</h3><div class=\"price\">{price}</div><a class=\"pick-order\" href=\"https://wa.me/918092828701?text=Namaste%2C%20mujhe%20Royal%20Tadka%20se%20order%20karna%20hai.\">Order on WhatsApp &rarr;</a></div>"};
+(function(){
+var C = window.PREMIUM || {};
+var SLUG = C.slug || 'site';
+var LS_ENQ = 'ww_enq_' + SLUG, LS_ADM = 'ww_admin_' + SLUG;
+if (C.accent) document.documentElement.style.setProperty('--ww-accent', C.accent);
+function lsGet(k, d){ try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch(e){ return d; } }
+function lsSet(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function waLink(){ return 'https://wa.me/' + (C.phone||'') + '?text=' + encodeURIComponent('Namaste! Mujhe ' + (C.name||'aapke business') + ' ke baare mein poochhna hai.'); }
+
+/* ---------- apply saved admin edits on load ---------- */
+function applyAdmin(){
+  var a = lsGet(LS_ADM, null); if(!a) return;
+  if (a.phone && a.phone !== C.phone){
+    document.querySelectorAll('[data-admin="phone"]').forEach(function(el){ el.textContent = a.phone; });
+    var digits = String(a.phone).replace(/\D/g,'');
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(function(el){
+      el.href = el.href.replace(/wa\.me\/\d+/, 'wa.me/' + digits);
+    });
+    C.phone = a.phone;
+  }
+  if (a.address) document.querySelectorAll('[data-admin="address"]').forEach(function(el){ el.textContent = a.address; });
+  if (a.hours) document.querySelectorAll('[data-admin="hours"]').forEach(function(el){ el.textContent = a.hours; });
+  if (a.tagline) document.querySelectorAll('[data-admin="tagline"]').forEach(function(el){ el.textContent = a.tagline; });
+  if (a.open === false || a.open === true) applyOpen(a.open);
+  if (a.services && a.services.length) renderServices(a.services);
+}
+function applyOpen(isOpen){
+  var pill = document.getElementById('open-pill');
+  if (pill){ pill.textContent = isOpen ? 'Open Now' : 'Closed'; pill.style.background = isOpen ? '#16a34a' : '#dc2626'; pill.style.color = '#fff'; }
+}
+function renderServices(list){
+  var grid = document.getElementById('services-grid'); if(!grid) return;
+  if (C.serviceCardHtml){
+    grid.innerHTML = list.map(function(s){
+      return C.serviceCardHtml.split('{name}').join(esc(s.name)).split('{price}').join(esc(s.price||'Price on Enquiry'));
+    }).join('');
+    return;
+  }
+  var tpl = grid.children[0]; if(!tpl) return;
+  var frag = document.createDocumentFragment();
+  list.forEach(function(s){
+    var card = tpl.cloneNode(true);
+    var title = card.querySelector('h3,h4,[data-svc-name]') || card;
+    var priceEl = card.querySelector('[data-svc-price],.price,.svc-price');
+    if (!priceEl){ var els = card.querySelectorAll('*'); for (var i=0;i<els.length;i++){ if (/Price on Enquiry|₹/.test(els[i].textContent) && els[i].children.length===0){ priceEl = els[i]; break; } } }
+    if (title && title !== card) title.textContent = s.name; else if (title === card){ card.childNodes.forEach(function(n){ if(n.nodeType===3 && n.textContent.trim()) n.textContent = s.name; }); }
+    if (priceEl) priceEl.textContent = s.price || 'Price on Enquiry';
+    frag.appendChild(card);
+  });
+  grid.innerHTML = ''; grid.appendChild(frag);
+}
+
+/* ---------- enquiries: intercept every form submit ---------- */
+document.addEventListener('submit', function(ev){
+  var f = ev.target; if(!f || f.id === 'ww-ai-form') return;
+  var data = {};
+  Array.prototype.forEach.call(f.elements || [], function(el){
+    if(!el.name && !el.id) return;
+    var key = String((el.name||el.id||'') + ' ' + (el.placeholder||'')).toLowerCase();
+    var val = String(el.value||'').trim(); if(!val) return;
+    if (key.indexOf('name') > -1 && !data.name) data.name = val;
+    else if ((key.indexOf('phone')>-1||key.indexOf('mobile')>-1||key.indexOf('number')>-1) && !data.phone) data.phone = val;
+    else if ((key.indexOf('message')>-1||key.indexOf('service')>-1||key.indexOf('require')>-1||key.indexOf('msg')>-1||key.indexOf('enquir')>-1) && !data.msg) data.msg = val;
+  });
+  if (!data.name && !data.phone && !data.msg) return;
+  var list = lsGet(LS_ENQ, []);
+  list.unshift({ name: data.name||'—', phone: data.phone||'—', msg: data.msg||'—', time: new Date().toLocaleString('en-IN', {day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}) });
+  lsSet(LS_ENQ, list.slice(0, 200));
+  renderEnq();
+}, false);
+
+/* ---------- admin panel ---------- */
+var panel = document.getElementById('ww-admin-panel');
+function renderEnq(){
+  var el = document.getElementById('ww-tab-enq'); if(!el) return;
+  var list = lsGet(LS_ENQ, []);
+  var h = '<h4>Enquiries (' + list.length + ')</h4>';
+  if (!list.length) h += '<p style="color:#6b7280;font-size:14px">Abhi koi enquiry nahi aayi. Jab koi form bharega, yahin dikhega.</p>';
+  list.forEach(function(e, i){
+    h += '<div class="ww-enq"><button type="button" data-del="' + i + '">Delete</button><b>' + esc(e.name) + '</b> <small>' + esc(e.time||'') + '</small><br><small>' + esc(e.phone) + '</small><br>' + esc(e.msg) + '</div>';
+  });
+  if (list.length) h += '<button class="ww-save" type="button" id="ww-clear-enq" style="background:#dc2626">Clear All Enquiries</button>';
+  el.innerHTML = h;
+  el.querySelectorAll('[data-del]').forEach(function(b){
+    b.onclick = function(){ var l = lsGet(LS_ENQ, []); l.splice(+b.getAttribute('data-del'), 1); lsSet(LS_ENQ, l); renderEnq(); renderStats(); };
+  });
+  var cl = document.getElementById('ww-clear-enq');
+  if (cl) cl.onclick = function(){ lsSet(LS_ENQ, []); renderEnq(); renderStats(); };
+}
+function renderEdit(){
+  var el = document.getElementById('ww-tab-edit'); if(!el) return;
+  var a = lsGet(LS_ADM, {}) || {};
+  var svcs = (a.services || C.services || []).map(function(s){ return s.name + ' | ' + (s.price||'Price on Enquiry'); }).join('\n');
+  el.innerHTML =
+    '<h4>Business Info</h4>' +
+    '<label>Phone (WhatsApp)</label><input class="ww-field" id="ww-f-phone" value="' + esc(a.phone || C.phone || '') + '">' +
+    '<label>Address</label><input class="ww-field" id="ww-f-addr" value="' + esc(a.address || C.address || '') + '">' +
+    '<label>Hours / Timings</label><input class="ww-field" id="ww-f-hours" value="' + esc(a.hours || C.hoursText || '') + '">' +
+    '<label>Hero tagline</label><input class="ww-field" id="ww-f-tag" value="' + esc(a.tagline || C.tagline || '') + '">' +
+    '<label>Services — ek line mein ek service: Name | Price</label><textarea class="ww-field" id="ww-f-svc" rows="7">' + esc(svcs) + '</textarea>' +
+    '<div class="ww-toggle"><span>Shop / Business Open hai?</span><input type="checkbox" id="ww-f-open" ' + ((a.open===false)?'':'checked') + '></div>' +
+    '<button class="ww-save" type="button" id="ww-save-info">Save Changes</button>' +
+    '<p style="color:#6b7280;font-size:12.5px;margin-top:10px">Save karte hi changes site par live dikhenge aur browser mein save rahenge.</p>';
+  document.getElementById('ww-save-info').onclick = function(){
+    var lines = document.getElementById('ww-f-svc').value.split('\n').map(function(l){ return l.trim(); }).filter(Boolean);
+    var services = lines.map(function(l){ var p = l.split('|'); return { name: (p[0]||'').trim(), price: (p[1]||'Price on Enquiry').trim() }; });
+    var adm = { phone: document.getElementById('ww-f-phone').value.trim(),
+      address: document.getElementById('ww-f-addr').value.trim(),
+      hours: document.getElementById('ww-f-hours').value.trim(),
+      tagline: document.getElementById('ww-f-tag').value.trim(),
+      services: services,
+      open: document.getElementById('ww-f-open').checked };
+    lsSet(LS_ADM, adm); applyAdmin(); renderStats();
+    var b = document.getElementById('ww-save-info'); b.textContent = 'Saved ✓'; setTimeout(function(){ b.textContent = 'Save Changes'; }, 1500);
+  };
+}
+function renderStats(){
+  var el = document.getElementById('ww-tab-stats'); if(!el) return;
+  var list = lsGet(LS_ENQ, []);
+  var svcCount = (lsGet(LS_ADM, {}).services || C.services || []).length;
+  var last = list.length ? list[0].time : '—';
+  var a = lsGet(LS_ADM, {});
+  el.innerHTML = '<h4>Stats</h4><div class="ww-stat-row">' +
+    '<div class="ww-stat"><b>' + list.length + '</b><span>Enquiries</span></div>' +
+    '<div class="ww-stat"><b>' + svcCount + '</b><span>Services</span></div></div>' +
+    '<h4>Status</h4><p style="font-size:14px">Business: <b>' + (a.open===false ? 'Closed' : 'Open') + '</b><br>Last enquiry: <b>' + esc(last) + '</b><br>Site: ' + esc(C.name||'') + ', ' + esc(C.city||'') + '</p>' +
+    '<h4>AI Assistant</h4><p style="font-size:14px">AI widget site ke neeche right corner mein hai — sirf is business ke baare mein jawab deta hai.</p>';
+}
+window.__wwAdmin = {
+  open: function(){ renderEnq(); renderEdit(); renderStats(); panel.classList.add('open'); },
+  close: function(){ panel.classList.remove('open'); },
+  tab: function(t){
+    document.querySelectorAll('#ww-admin-tabs button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-tab')===t); });
+    ['enq','edit','stats'].forEach(function(x){ var d = document.getElementById('ww-tab-'+x); if(d) d.style.display = (x===t)?'':'none'; });
+    if (t==='enq') renderEnq(); if (t==='edit') renderEdit(); if (t==='stats') renderStats();
+  }
+};
+window.closeDrawer = function(){ window.__wwAdmin.close(); if (window.__wwAI) window.__wwAI.close(); };
+
+/* ---------- AI assistant ---------- */
+var aiPanel = document.getElementById('ww-ai-panel');
+var msgsEl = document.getElementById('ww-ai-msgs');
+function aiSay(text, who){
+  var d = document.createElement('div'); d.className = 'ww-msg ' + (who||'bot');
+  if (who === 'bot'){ d.innerHTML = text; } else { d.textContent = text; }
+  msgsEl.appendChild(d); msgsEl.scrollTop = msgsEl.scrollHeight;
+}
+function aiAnswer(q){
+  var s = String(q||'').toLowerCase();
+  var has = function(){ for (var i=0;i<arguments.length;i++){ if (s.indexOf(arguments[i]) > -1) return true; } return false; };
+  if (has('namaste','hello','hi','hey','ram ram')) return 'Namaste! Main ' + esc(C.name||'is business') + ' ka AI assistant hoon. Timings, price, address ya booking — kuch bhi poochhiye.';
+  if (has('timing','khula','hours','time','kab','open','band')) return 'Timings: ' + esc(C.hoursText||'—') + '.\n' + (C.hoursNote||'');
+  if (has('price','rate','charge','cost','fees','kitne','paisa','daam')) {
+    var lines = (C.services||[]).map(function(x){ return '• ' + x.name + ' — ' + (x.price||'Price on Enquiry'); }).join('\n');
+    return 'Price details:\n' + (lines||'Har service ka rate Price on Enquiry hai.') + '\nSahi rate ke liye WhatsApp par poochhiye.';
+  }
+  if (has('address','kahan','location','pata','kahaan','rasta','reach')) return 'Address: ' + esc(C.address||'—') + '.';
+  if (has('phone','number','contact','call','whatsapp','mobile')) return 'Aap seedha WhatsApp par message kar sakte hain: ' + '<a href="' + waLink() + '" target="_blank">WhatsApp par baat karein</a>' + ' (' + esc(C.phone||'') + ').';
+  if (has('book','enquir','order','appointment','admission','join','member')) return 'Booking/enquiry bahut easy hai — site par form bhariye ya seedha WhatsApp karein: ' + '<a href="' + waLink() + '" target="_blank">WhatsApp par baat karein</a>' + '.';
+  if (has('admin','password','login')) return 'Admin panel site ke owner ke liye hai — usmein koi password nahi hai, Admin button se seedha khulta hai. Wahan enquiries aur business info manage hoti hai.';
+  var svcs = C.services||[];
+  for (var i=0;i<svcs.length;i++){
+    var nm = String(svcs[i].name||'').toLowerCase();
+    var first = nm.split(' ')[0];
+    if (nm && first.length > 3 && s.indexOf(first) > -1) return svcs[i].name + ' — ' + (svcs[i].price||'Price on Enquiry') + '. ' + 'Aur details ke liye WhatsApp karein.';
+  }
+  var faqs = C.faqs||[];
+  for (var j=0;j<faqs.length;j++){
+    var keys = faqs[j].keys||[];
+    for (var k=0;k<keys.length;k++){ if (s.indexOf(String(keys[k]).toLowerCase()) > -1) return faqs[j].a; }
+  }
+  if (has('about','kaun','detail','info')) return esc(C.about || (C.name + ', ' + C.city + ' — ' + (C.address||'')));
+  return 'Main sirf ' + esc(C.name||'is business') + ' ke baare mein madad kar sakta hoon — timings, price, address ya booking poochhiye. Baaki ke liye WhatsApp par baat karein: ' + '<a href="' + waLink() + '" target="_blank">WhatsApp</a>';
+}
+window.__wwAI = {
+  toggle: function(){ var open = aiPanel.classList.toggle('open'); if (open && !msgsEl.children.length) aiSay('Namaste! Main ' + esc(C.name||'is business') + ' ka AI assistant hoon. Timings, price, address ya booking ke baare mein poochhiye.', 'bot'); },
+  close: function(){ aiPanel.classList.remove('open'); },
+  ask: function(q){ aiSay(q, 'user'); setTimeout(function(){ aiSay(aiAnswer(q), 'bot'); }, 250); }
+};
+document.getElementById('ww-ai-form').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var inp = document.getElementById('ww-ai-input');
+  var q = inp.value.trim(); if(!q) return;
+  inp.value = ''; window.__wwAI.ask(q);
+});
+(C.chips||['Timings kya hai?','Price kya hai?','Address kya hai?','Booking kaise karein?']).forEach(function(ch){
+  var b = document.createElement('button'); b.type = 'button'; b.textContent = ch;
+  b.onclick = function(){ window.__wwAI.ask(ch); };
+  document.getElementById('ww-ai-chips').appendChild(b);
+});
+document.getElementById('ww-admin-title').textContent = 'Admin — ' + (C.name||'');
+document.getElementById('ww-ai-title').textContent = (C.name||'') + ' AI Assistant';
+applyAdmin();
+renderEnq();
+})();
+</script>
+<!-- ===== /PREMIUM SNIPPET ===== -->
+
 </body>
 </html>
